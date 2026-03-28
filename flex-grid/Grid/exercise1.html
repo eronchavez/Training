@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise-Grid-Flex</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            background-color: antiquewhite;
+        }
+
+        .header{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 10px;;
+        }
+
+        .main{
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .main-list{
+            border: 1px black solid;
+            padding: 10px;
+            height: 100px;
+            width: 500px;
+        }
+
+        .main-list:hover{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header">
+            <h1>Grid Practice</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic minus saepe dignissimos illum doloremque? Aliquam quas corrupti exercitationem sed blanditiis possimus beatae deleniti ab rerum tenetur error, sit nesciunt accusantium.</p>
+        </div>
+
+    </header>
+
+    <main>
+        <div class="main">
+            <div class="main-list">1</div>
+            <div class="main-list">2</div>
+            <div class="main-list">3</div>
+            <div class="main-list">4</div>
+            <div class="main-list">5</div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer">
+            <a href="youtube.com">Youtube</a>
+            <a href="contact"> Contact</a>
+            <a href="location"> Location</a>
+        </div>
+    </footer>
+    
+</body>
+</html>

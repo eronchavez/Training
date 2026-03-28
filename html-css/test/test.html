@@ -1,0 +1,99 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test</title>
+</head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: blue;
+        }
+
+        p#p{
+            color: aliceblue;
+        }
+
+        .class{
+            text-decoration: underline;
+        }
+
+        header  p{
+            font-style: italic;
+        }
+
+        h2 + p {
+            color: yellow;
+        }
+        
+      
+   img[src]:nth-of-type(1){
+            border: 10px solid black;
+            height: 500px;
+            width: 500px;
+            margin: 10px;
+       }
+
+       img[src]:nth-of-type(2){
+            border: 10px solid black;
+            height: 500px;
+            width: 500px;
+            margin: 10px;
+       }
+
+
+       img[alt="train"]:hover{
+            border: 10px solid blueviolet;
+       }
+
+       li:nth-child(2):hover{
+            color: blue;
+       }
+        
+
+       footer a:hover{
+            color: red;
+       }
+
+       footer > button:hover{
+            background-color: aqua;
+       }
+        
+    </style>
+<body>
+    <header>
+        <h1>Test</h1>
+        <div>
+            <p class="class">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Provident odit magnam non omnis cum velit numquam vel culpa possimus ipsam dolorum, iusto voluptates dignissimos placeat! Quam sequi quasi velit sunt.</p>
+        </div>
+    </header>
+
+    <main>
+        <h2>Test</h2>
+        <p class="class">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Placeat fugiat laborum illum amet corrupti sequi repellendus corporis necessitatibus, quod enim eum reiciendis delectus ipsa facere? Eius repellat reiciendis vel! Sapiente?</p>
+        <p id="p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa reiciendis natus assumenda voluptates hic voluptate tempora enim odit nesciunt, error porro cum quos similique deleniti laborum illo veritatis aliquid cupiditate.</p>
+        <p class="class"><a href="youtube.com">Lorem ipsum</a> dolor sit amet, consectetur adipisicing elit. Quia dicta accusantium dolore provident adipisci, cum optio blanditiis maxime autem assumenda veniam est doloremque excepturi quidem accusamus! Accusantium possimus enim sit.</p>
+        <ul>
+            <li>Item1</li>
+            <li>Item2</li>
+            <li>Item3</li>
+            <li>Item4</li>
+        </ul>
+
+        <img src="img/train.jpg" alt="train">
+        <img src="img/image.jpg" alt="train2">
+
+    </main>
+
+    <footer>
+        <p>Copy <a href="google.com">google</a></p>
+        <button>Click me!</button>
+    </footer>
+    
+    
+</body>
+</html>

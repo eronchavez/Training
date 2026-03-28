@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Practice</title>
+    <style>
+        /* FLEX CONTAINER */
+        .container {
+            display: flex;
+
+            /* Try changing these 👇 */
+            flex-direction: row;        /* row | column */
+            justify-content: space-between;/* center | space-between | space-around | space-evenly */
+            align-items: stretch;       /* center | flex-start | flex-end */
+
+            height: 300px;
+            border: 3px solid black;
+            padding: 10px;
+            gap: 10px;
+
+            flex-wrap: nowrap;
+        }
+
+        /* FLEX ITEMS */
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            border: 2px solid navy;
+            font-size: 24px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box1 { background-color: lightcoral; }
+        .box2 { background-color: lightgreen; }
+        .box3 { background-color: lightskyblue; }
+
+
+        
+        .box1 {order: 3;} 
+        .box2 { order: 1; }
+        .box3 { order: 2; }
+
+
+    </style>
+</head>
+<body>
+
+    <h2>Flexbox Playground</h2>
+
+    <div class="container">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+    </div>
+
+</body>
+</html>

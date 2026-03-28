@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  display: flex;
+  flex-direction: column; 
+  height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  border-bottom: 1px solid #ccc;
+  background-color: white;
+}
+
+main {
+  flex: 1;
+  padding-top: 60px; 
+  padding-bottom: 60px; 
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  border-top: 1px solid #ccc;
+  background-color: white;
+}
+
+.nav-btn {
+  flex: 1;
+  padding: 0.75rem;
+  background-color: none; 
+  border: none;
+  cursor: pointer;
+}
+
+.nav-btn.active {
+  background-color: #007BFF;
+  color: white;
+}
+
+#backBtn {
+    font-size: 2rem;
+    width: 50px;
+}
+
+.carpark-card {
+    border: 1px solid black;
+    border-radius: 10px ;
+    padding: 1em;
+    margin-bottom: 1em;
+}
+
+#weather-container {
+  display: flex;
+  min-height: 100%;
+  overflow-x: scroll;
+  scroll-snap-type: X mandatory;
+  padding: 2em;
+}
+
+.weather-cards{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid black;
+  padding: 1em;
+  margin: 1em;
+  scroll-snap-align: center;
+
+}
+
+
+svg{
+  width: 300px;
+  height: 300px;
+  transition: all 0.3s ease;
+
+}
+
+svg:hover{
+  stroke: #1c3e60;
+  stroke-width: 1;
+  fill: none;
+  animation: stroke-animation 2s forwards;
+}
+
+
+@keyframes stroke-animation{
+  from {
+    stroke-dasharray: 50;
+    stroke-dashoffset: 200;
+  }
+
+  to {
+    stroke-dasharray: 200;
+    stroke-dashoffset: 0;
+  }
+}
+
+

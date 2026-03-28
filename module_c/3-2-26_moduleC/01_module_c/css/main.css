@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#main{
+    flex: 1;
+    padding-top: 60px;
+}
+
+header{
+    display: flex;
+    gap: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: aqua;
+}
+
+#backBtn{
+    height: 50px;
+    width: 50px;
+    margin-left: 20px;
+}
+
+
+.buttons{
+    
+    background-color: aqua;
+    padding: 5px;
+    margin-bottom: 20px;
+    
+}
+
+.active{
+    background-color: green;
+    color: white;
+    
+}
+
+nav{
+    bottom: 0 ;
+    left: 0;
+    right: 0;
+    background-color: aqua;
+    position: fixed;
+}
+
+
+

@@ -1,0 +1,26 @@
+.boxes{
+    height: 200px;
+    width: 200px;
+  
+}
+
+#box1{
+    border: 10px solid gold;
+    padding: 20px;
+    padding-bottom: 50px;
+   
+}
+
+ #box2{
+    border: 10px solid cadetblue;
+    margin-left: 220px;
+    border-width: 20px 10px;
+ }
+
+ #box3{
+    border: 10px solid indianred;
+ }
+
+ p{
+    margin: 0;
+ }

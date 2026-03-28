@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sign Up</h1>
+    </header>
+
+    <main>
+        <form action="" method="POST">
+            <label for="name">First name:</label>
+            <input type="text" placeholder="ENTER YOUR NAME" name="name"> <br> <br>
+            <label for="lastname" name="lastname">Last name:</label>
+            <input type="text" placeholder="ENTER YOUR LAST NAME"> <br> <br>
+            <label for="birthdate"> Date of birth</label> 
+            <input type="date" name="birthdate"> <br> <br>
+            <label for="gender">Gender</label>
+            <input type="radio" id="male" name="gender" value="male"> 
+            <label for="male"> Male</label>
+            <input type="radio" id="female" value="female" name="gender">
+            <label for="female" >Female</label> <br> <br>
+            <label for="country">Country</label> 
+            <select name="country" id="country">
+                <option>Albania</option>
+                <option>USA</option>
+                <option value="PH">Philippines</option>
+                <option value="">Australia</option>
+            </select>
+            <label for="email">Email</label>
+            <input type="email" name="email" placeholder="ENTER YOUR EMAIL"> <br> <br>
+            <label for="phone">Phone</label>
+            <input type="tel" name="phone" placeholder="ENTER YOUR PHONE NUMBER"> <br> <br>
+            <label for="password">Password</label>
+            <input type="password" name="password" placeholder="ENTER YOUR PASSWORD"> <br> <br>
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" name="confirmPasword" placeholder="CONFIRM PASSWORD"> <br> <br>
+            <input type="checkbox" name="checkbox">
+            <label for="checkbox">I agree to the Terms of use</label> <br> <br>
+            <input type="submit" value="Submit"> 
+            <input type="button" name="cancel" value="Cancel">
+        </form>
+
+    </main>
+    
+</body>
+</html>

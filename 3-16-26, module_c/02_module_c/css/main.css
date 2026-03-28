@@ -1,0 +1,64 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    position: fixed;
+    padding: 1rem;
+    top: 0;
+    right: 0;
+    left: 0;
+    border-bottom: 1px solid #ccc;
+    background-color: white;
+}
+
+main{
+    flex: 1;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+nav{
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    border-top: 1px solid #ccc;
+    background-color: white;
+}
+
+.nav-btn{
+    flex: 1;
+    background-color: none;
+    border: none;
+    padding: 0.75rem;
+    cursor: pointer;
+}
+
+.nav-btn.active{
+    background-color: blue;
+    color: white;
+}
+
+#backBtn{
+    font-size: 2rem;
+    width: 50px;
+}
+
+.carpark-card{
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-bottom: 1em;
+    padding: 1em;
+}
